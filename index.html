@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="icon" type="image/png" href="/favicon.png" />
+        <!-- interactive-widget=resizes-content: the soft keyboard shrinks the
+             layout viewport, so a bottom sheet or sticky CTA pinned with
+             `fixed bottom-0` rides above the keyboard instead of sitting
+             behind it.
+             viewport-fit=cover: lets env(safe-area-inset-*) report real values
+             so `pt-safe` / `pb-safe` can clear the notch and home indicator. -->
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content"
+        />
+        <meta name="theme-color" content="#ffffff" />
+        <title>Guiddini</title>
+    </head>
+
+    <body>
+        <div id="root"></div>
+        <script type="module" src="/src/main.tsx"></script>
+    </body>
+</html>

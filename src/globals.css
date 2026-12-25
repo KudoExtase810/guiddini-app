@@ -1,0 +1,324 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Guiddini brand theme — white surfaces, orange accent.
+ *
+ * Ported 1:1 from the HeroUI palette in `guiddini-native/src/global.css`.
+ * HeroUI's token names don't line up with shadcn's, so the mapping is:
+ *
+ *   heroui `accent`            → shadcn `primary`   (the orange)
+ *   heroui `surface`           → shadcn `card` / `popover`
+ *   heroui `surface-secondary` → shadcn `muted` / `secondary`
+ *   heroui `muted` (text)      → shadcn `muted-foreground`
+ *   heroui `danger`            → shadcn `destructive`
+ *
+ * shadcn's own `--accent` is the subtle hover background, NOT the brand
+ * colour — `--primary-soft` below is the equivalent of heroui's
+ * `accent-soft`, the tinted chip/icon-well background used all over the app.
+ */
+
+:root {
+    --background: oklch(0.9911 0.0018 67.8);
+    --foreground: oklch(0.2603 0.0125 60.15);
+
+    --card: oklch(1 0 0);
+    --card-foreground: var(--foreground);
+    --popover: oklch(1 0 0);
+    --popover-foreground: var(--foreground);
+
+    --primary: oklch(0.6658 0.2078 40.24);
+    --primary-foreground: oklch(1 0 0);
+    /* Tinted orange well — chips, icon backdrops, empty-state circles. */
+    --primary-soft: oklch(0.9541 0.0332 52.5);
+    --primary-soft-foreground: oklch(0.4818 0.1503 40.24);
+
+    --secondary: oklch(0.9536 0.0088 67.75);
+    --secondary-foreground: var(--foreground);
+
+    --muted: oklch(0.9691 0.0055 67.78);
+    --muted-foreground: oklch(0.5613 0.0264 62.03);
+
+    --accent: oklch(0.9491 0.0084 67.75);
+    --accent-foreground: var(--foreground);
+
+    --destructive: oklch(0.6237 0.2237 27.32);
+    --destructive-foreground: oklch(1 0 0);
+
+    --success: oklch(0.6268 0.1699 149.21);
+    --warning: oklch(0.7686 0.1647 70.08);
+
+    --border: oklch(0.9219 0.0091 67.72);
+    --separator: oklch(0.8853 0.0109 67.7);
+    --input: oklch(0.9691 0.0055 67.78);
+    --ring: var(--primary);
+
+    --chart-1: oklch(0.6658 0.2078 40.24);
+    --chart-2: oklch(0.7286 0.1543 55.12);
+    --chart-3: oklch(0.6268 0.1699 149.21);
+    --chart-4: oklch(0.5877 0.0492 248.6738);
+    --chart-5: oklch(0.5613 0.0264 62.03);
+
+    --font-sans: "Figtree Variable", sans-serif;
+    --font-display: "Plus Jakarta Sans Variable", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+
+    --radius: 1rem;
+
+    /* Warm, orange-tinted elevation — the native app's `shadow-surface` and
+       `shadow-field`, kept under the same names so ported markup carries over
+       unchanged. */
+    --shadow-surface: 0 4px 16px -4px rgb(160 82 15 / 0.1),
+        0 1px 3px -1px rgb(160 82 15 / 0.06);
+    --shadow-field: 0 2px 8px -2px rgb(160 82 15 / 0.08),
+        0 1px 2px 0 rgb(160 82 15 / 0.04);
+
+    --shadow-2xs: 0 1px 2px 0 rgb(160 82 15 / 0.04);
+    --shadow-xs: var(--shadow-field);
+    --shadow-sm: var(--shadow-field);
+    --shadow: var(--shadow-surface);
+    --shadow-md: var(--shadow-surface);
+    --shadow-lg: 0 8px 28px -8px rgb(160 82 15 / 0.14),
+        0 2px 6px -2px rgb(160 82 15 / 0.08);
+    --shadow-xl: 0 16px 44px -12px rgb(160 82 15 / 0.18),
+        0 4px 10px -4px rgb(160 82 15 / 0.08);
+    --shadow-2xl: 0 24px 60px -16px rgb(160 82 15 / 0.24);
+
+    --tracking-normal: -0.01em;
+    --spacing: 0.25rem;
+}
+
+/*
+ * Guiddini ships light-only (`main.tsx` pins `.light` on <html>), matching
+ * `Uniwind.setTheme("light")` in the native app. This block exists so the app
+ * degrades sanely if dark is ever switched on, and so any OS-level dark
+ * heuristics in the WebView have something coherent to land on.
+ */
+.dark {
+    --background: oklch(0.2103 0.0113 60.15);
+    --foreground: oklch(0.9691 0.0055 67.78);
+
+    --card: oklch(0.2603 0.0125 60.15);
+    --card-foreground: var(--foreground);
+    --popover: oklch(0.2603 0.0125 60.15);
+    --popover-foreground: var(--foreground);
+
+    --primary: oklch(0.6658 0.2078 40.24);
+    --primary-foreground: oklch(1 0 0);
+    --primary-soft: oklch(0.3305 0.0684 40.24);
+    --primary-soft-foreground: oklch(0.8214 0.1099 45);
+
+    --secondary: oklch(0.3103 0.0138 60.15);
+    --secondary-foreground: var(--foreground);
+
+    --muted: oklch(0.2903 0.0129 60.15);
+    --muted-foreground: oklch(0.7113 0.0189 62.03);
+
+    --accent: oklch(0.3303 0.0142 60.15);
+    --accent-foreground: var(--foreground);
+
+    --border: oklch(0.3303 0.0142 60.15);
+    --separator: oklch(0.3703 0.0151 60.15);
+    --input: oklch(0.3103 0.0138 60.15);
+
+    --shadow-surface: 0 4px 16px -4px rgb(0 0 0 / 0.4),
+        0 1px 3px -1px rgb(0 0 0 / 0.3);
+    --shadow-field: 0 2px 8px -2px rgb(0 0 0 / 0.35),
+        0 1px 2px 0 rgb(0 0 0 / 0.25);
+}
+
+@theme inline {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --color-card: var(--card);
+    --color-card-foreground: var(--card-foreground);
+    --color-popover: var(--popover);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-primary: var(--primary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary-soft: var(--primary-soft);
+    --color-primary-soft-foreground: var(--primary-soft-foreground);
+    --color-secondary: var(--secondary);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-muted: var(--muted);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-accent: var(--accent);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-destructive: var(--destructive);
+    --color-destructive-foreground: var(--destructive-foreground);
+    --color-success: var(--success);
+    --color-warning: var(--warning);
+    --color-border: var(--border);
+    --color-separator: var(--separator);
+    --color-input: var(--input);
+    --color-ring: var(--ring);
+    --color-chart-1: var(--chart-1);
+    --color-chart-2: var(--chart-2);
+    --color-chart-3: var(--chart-3);
+    --color-chart-4: var(--chart-4);
+    --color-chart-5: var(--chart-5);
+
+    --font-sans: var(--font-sans);
+    --font-display: var(--font-display);
+    --font-mono: var(--font-mono);
+
+    --radius-sm: calc(var(--radius) - 8px);
+    --radius-md: calc(var(--radius) - 4px);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) + 4px);
+
+    --shadow-surface: var(--shadow-surface);
+    --shadow-field: var(--shadow-field);
+    --shadow-2xs: var(--shadow-2xs);
+    --shadow-xs: var(--shadow-xs);
+    --shadow-sm: var(--shadow-sm);
+    --shadow: var(--shadow);
+    --shadow-md: var(--shadow-md);
+    --shadow-lg: var(--shadow-lg);
+    --shadow-xl: var(--shadow-xl);
+    --shadow-2xl: var(--shadow-2xl);
+
+    --tracking-tighter: calc(var(--tracking-normal) - 0.05em);
+    --tracking-tight: calc(var(--tracking-normal) - 0.025em);
+    --tracking-normal: var(--tracking-normal);
+    --tracking-wide: calc(var(--tracking-normal) + 0.025em);
+    --tracking-wider: calc(var(--tracking-normal) + 0.05em);
+    --tracking-widest: calc(var(--tracking-normal) + 0.1em);
+}
+
+/* --- Safe areas ---
+   Capacitor is told not to inset the WebView (see capacitor.config.ts), so
+   the app pads itself. These stand in for the native app's `pt-safe` /
+   `pb-safe` so ported markup keeps the same class names. */
+
+@utility pt-safe {
+    padding-top: env(safe-area-inset-top, 0px);
+}
+
+@utility pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@utility top-safe {
+    top: env(safe-area-inset-top, 0px);
+}
+
+@utility bottom-safe {
+    bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Bottom padding that clears BOTH the tab bar and the home indicator. The
+   dock is 4rem tall; anything scrolling underneath it needs this. */
+@utility pb-dock {
+    padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
+}
+
+/* --- Base Styles --- */
+
+* {
+    @apply border-border;
+}
+
+button {
+    @apply cursor-pointer;
+}
+
+html {
+    /* Overscroll bounce on a full-screen WebView reveals the page behind the
+       app and reads as a broken native app, not a browser. */
+    overscroll-behavior: none;
+}
+
+body {
+    @apply bg-background text-foreground;
+    font-family: "Figtree Variable", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+    overscroll-behavior: none;
+    /* No text selection lasso on long-press — inputs opt back in below. */
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+input,
+textarea,
+[contenteditable] {
+    -webkit-user-select: text;
+    user-select: text;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Plus Jakarta Sans Variable", "Figtree Variable", sans-serif;
+    font-weight: 700;
+    letter-spacing: var(--tracking-tight);
+}
+
+/* --- Scrollbar ---
+   Invisible on the phone; the desktop dev preview still needs something. */
+
+::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+@media (pointer: fine) {
+    ::-webkit-scrollbar {
+        width: 10px;
+        height: 10px;
+    }
+    ::-webkit-scrollbar-track {
+        background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+        background: oklch(from var(--foreground) l c h / 0.2);
+        border: 3px solid transparent;
+        background-clip: padding-box;
+        border-radius: 999px;
+    }
+}
+
+::selection {
+    background: oklch(from var(--primary) l c h / 0.25);
+}
+
+/* --- Horizontal strips ---
+   Chip rows and the booking date picker: plain overflow with the scrollbar
+   hidden. The card carousels use the Embla-backed `ui/carousel` instead —
+   these are strips, not paged content. */
+
+.h-scroll {
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+}
+
+.h-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+/* Tab bar + any other tap target that should never show a highlight or drag
+   a text selection with it. */
+.dock-item {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+}
+
+/* --- RTL ---
+   Arabic flips the whole layout. Logical properties cover most of it; these
+   handle the few places a physical direction is baked in. */
+
+[dir="rtl"] .rtl-flip {
+    transform: scaleX(-1);
+}

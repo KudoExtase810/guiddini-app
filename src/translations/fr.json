@@ -1,0 +1,287 @@
+{
+    "common": {
+        "back": "Retour",
+        "close": "Fermer",
+        "cancel": "Annuler",
+        "retry": "Réessayer",
+        "done": "Terminé",
+        "seeAll": "Tout voir",
+        "signIn": "Se connecter",
+        "share": "Partager"
+    },
+    "tabs": {
+        "home": "Accueil",
+        "explore": "Explorer",
+        "bookings": "Réservations",
+        "profile": "Profil"
+    },
+    "home": {
+        "hero": {
+            "title": "Découvrez l'âme du pays",
+            "subtitle": "Trésors cachés, expériences locales, moments inoubliables"
+        },
+        "searchPlaceholder": "Trouvez des lieux et des activités",
+        "categories": "Parcourir par catégorie",
+        "activities": {
+            "title": "Activités disponibles",
+            "subtitle": "Activités sélectionnées près de chez vous"
+        },
+        "experiences": {
+            "title": "Expériences locales inoubliables",
+            "subtitle": "Des parcours soigneusement choisis qui marquent"
+        }
+    },
+    "search": {
+        "title": "Recherche",
+        "placeholder": "Activités, lieux, hôtes…",
+        "recent": "Recherches récentes",
+        "clearAll": "Tout effacer",
+        "suggestions": "Suggestions",
+        "empty": "Commencez à taper pour trouver des activités, lieux et hôtes",
+        "noResults": "Aucun résultat pour cette recherche"
+    },
+    "explore": {
+        "title": "Explorer",
+        "searchPlaceholder": "Rechercher une activité",
+        "filters": "Filtres",
+        "filtersTitle": "Filtres et tri",
+        "category": "Catégorie",
+        "categoryAll": "Toutes",
+        "priceRange": "Fourchette de prix",
+        "minRating": "Note minimale",
+        "anyRating": "Toute note",
+        "sortBy": "Trier par",
+        "sort": {
+            "recent": "Plus récentes",
+            "priceAsc": "Prix : croissant",
+            "priceDesc": "Prix : décroissant",
+            "ratingDesc": "Mieux notées"
+        },
+        "apply": "Afficher les résultats",
+        "reset": "Réinitialiser",
+        "clearAll": "Tout effacer",
+        "results_one": "{{count}} résultat",
+        "results_other": "{{count}} résultats",
+        "noResults": "Aucune activité ne correspond à vos filtres",
+        "from": "Dès",
+        "loadMore": "Voir plus"
+    },
+    "activity": {
+        "hostedBy": "Proposé par {{name}}",
+        "localProvider": "Hôte local",
+        "about": "À propos de cette activité",
+        "reviews": "Avis",
+        "reviewsCount_one": "{{count}} avis",
+        "reviewsCount_other": "{{count}} avis",
+        "noReviews": "Pas encore d'avis",
+        "bookNow": "Réserver",
+        "editActivity": "Gérer l'activité",
+        "from": "Dès",
+        "perPerson": "par personne",
+        "notFound": "Activité introuvable"
+    },
+    "provider": {
+        "role": "Hôte local",
+        "activitiesTitle": "Activités de {{name}}",
+        "noActivities": "Cet hôte n'a pas encore publié d'activités",
+        "stats": {
+            "activities": "Activités",
+            "rating": "Note",
+            "joined": "Membre depuis"
+        }
+    },
+    "booking": {
+        "title": "Réserver cette activité",
+        "from": "Dès",
+        "confirm": "Confirmer la réservation",
+        "done": "Terminé",
+        "priceBreakdown": "Détail du prix",
+        "confirmedTitle": "C'est réservé !",
+        "confirmedBody": "Votre hôte a été prévenu. Vous recevrez un rappel la veille de l'activité.",
+        "fields": {
+            "date": "Date",
+            "guests": "Participants",
+            "guestsLabel_one": "{{count}} participant",
+            "guestsLabel_other": "{{count}} participants",
+            "notes": "Quelque chose à nous signaler ?",
+            "notesPlaceholder": "Allergies, langue préférée, besoins d'accessibilité…"
+        },
+        "summary": {
+            "activity": "Activité",
+            "date": "Date",
+            "guests": "Participants",
+            "bookingId": "N° de réservation",
+            "total": "Total"
+        },
+        "errors": {
+            "dateRequired": "Choisissez une date",
+            "failed": "Impossible de créer la réservation"
+        },
+        "signInTitle": "Connectez-vous pour réserver",
+        "signInBody": "Créez un compte ou connectez-vous pour réserver votre place."
+    },
+    "bookings": {
+        "title": "Mes réservations",
+        "emptyTitle": "Aucune réservation",
+        "emptyBody": "Vos réservations d'activités apparaîtront ici.",
+        "exploreCta": "Explorer les activités",
+        "signInTitle": "Vos aventures vivent ici",
+        "signInBody": "Connectez-vous pour voir et gérer vos réservations.",
+        "status": {
+            "PENDING": "En attente",
+            "CONFIRMED": "Confirmée",
+            "CANCELLED": "Annulée",
+            "COMPLETED": "Terminée"
+        },
+        "guests_one": "{{count}} participant",
+        "guests_other": "{{count}} participants",
+        "cancel": "Annuler la réservation",
+        "cancelTitle": "Annuler cette réservation ?",
+        "cancelBody": "L'hôte sera prévenu. Cette action est définitive.",
+        "keep": "La garder",
+        "confirmCancel": "Oui, annuler",
+        "cancelled": "Réservation annulée",
+        "cancelFailed": "Impossible d'annuler la réservation"
+    },
+    "profile": {
+        "title": "Profil",
+        "guestTitle": "Bienvenue sur Guiddini",
+        "guestBody": "Connectez-vous pour réserver des activités, gérer vos voyages et plus encore.",
+        "account": {
+            "title": "Compte",
+            "name": "Nom",
+            "namePlaceholder": "Votre nom",
+            "email": "Email",
+            "save": "Enregistrer",
+            "updated": "Profil mis à jour",
+            "updateFailed": "Impossible de mettre à jour le profil"
+        },
+        "language": {
+            "title": "Langue"
+        },
+        "provider": {
+            "title": "Outils hôte",
+            "newActivity": "Publier une nouvelle activité",
+            "myActivities": "Mes activités",
+            "incomingBookings": "Réservations reçues"
+        },
+        "signOut": "Se déconnecter",
+        "version": "Guiddini v{{version}}"
+    },
+    "auth": {
+        "welcomeTitle": "Bienvenue sur Guiddini",
+        "welcomeSubtitle": "Entrez votre email pour vous connecter ou créer un compte",
+        "emailLabel": "Email",
+        "emailPlaceholder": "vous@exemple.com",
+        "continueWithEmail": "Continuer avec l'email",
+        "checkEmailTitle": "Vérifiez vos emails",
+        "checkEmailBody": "Nous avons envoyé un code à 6 chiffres à",
+        "verify": "Se connecter",
+        "resendCode": "Renvoyer le code",
+        "resendIn": "Renvoyer dans {{count}}s",
+        "codeSent": "Code de vérification envoyé",
+        "useDifferentEmail": "Utiliser un autre email",
+        "errors": {
+            "invalidEmail": "Entrez un email valide",
+            "sendFailed": "Impossible d'envoyer le code",
+            "verifyFailed": "Code invalide ou expiré"
+        },
+        "codeResent": "Code de vérification renvoyé"
+    },
+    "onboarding": {
+        "language": {
+            "title": "Choisissez votre langue",
+            "subtitle": "Le reste de l'application s'adaptera"
+        },
+        "slides": {
+            "discover": {
+                "title": "Découvrez l'âme du pays",
+                "description": "Sentiers cachés, médinas vibrantes, dunes à perte de vue — le tout sélectionné, le tout authentique."
+            },
+            "locals": {
+                "title": "Proposé par ceux qui le vivent",
+                "description": "Chaque activité vient d'un local qui connaît l'endroit par cœur."
+            },
+            "book": {
+                "title": "Réservez en un instant, repartez avec des souvenirs",
+                "description": "Choisissez une date, réservez votre place et présentez-vous. On s'occupe du reste."
+            }
+        },
+        "continue": "Continuer",
+        "next": "Suivant",
+        "start": "Commencer l'exploration"
+    },
+    "newActivity": {
+        "title": "Nouvelle activité",
+        "publish": "Publier l'activité",
+        "successToast": "Activité publiée",
+        "sections": {
+            "media": "Photos",
+            "basics": "Essentiel",
+            "details": "Détails"
+        },
+        "media": {
+            "add": "Ajouter",
+            "hint": "{{count}}/{{max}} — la première sera la couverture",
+            "uploading": "Envoi…"
+        },
+        "fields": {
+            "title": "Titre",
+            "titlePlaceholder": "ex. Balade à dos de chameau au coucher du soleil à Taghit",
+            "description": "Description",
+            "descriptionPlaceholder": "Expliquez ce qui rend cette activité spéciale — ce qu'on y voit, fait et vit.",
+            "category": "Catégorie",
+            "categoryPlaceholder": "Choisissez une catégorie",
+            "wilaya": "Wilaya",
+            "wilayaPlaceholder": "Où cela se passe-t-il ?",
+            "price": "Prix par personne (DA)"
+        },
+        "errors": {
+            "titleTooShort": "Donnez un titre d'au moins 4 caractères",
+            "descriptionTooShort": "Un peu plus de détails — au moins 20 caractères",
+            "categoryRequired": "Choisissez une catégorie",
+            "wilayaRequired": "Choisissez une wilaya",
+            "priceRequired": "Fixez un prix supérieur à 0",
+            "mediaRequired": "Ajoutez au moins une photo",
+            "uploadFailed": "Impossible d'envoyer vos photos",
+            "failed": "Impossible de publier l'activité"
+        }
+    },
+    "editActivity": {
+        "title": "Modifier l'activité",
+        "save": "Enregistrer",
+        "updated": "Activité mise à jour",
+        "updateFailed": "Impossible d'enregistrer vos modifications",
+        "delete": "Supprimer cette activité",
+        "deleteTitle": "Supprimer cette activité ?",
+        "deleteBody": "Elle disparaîtra de Guiddini avec ses réservations. Cette action est irréversible.",
+        "confirmDelete": "Oui, supprimer",
+        "deleted": "Activité supprimée",
+        "deleteFailed": "Impossible de supprimer l'activité",
+        "notAllowed": "Vous ne pouvez modifier que les activités que vous proposez"
+    },
+    "incomingBookings": {
+        "title": "Réservations reçues",
+        "bookedBy": "Réservé par {{name}}",
+        "notes": "Notes du client",
+        "confirm": "Confirmer",
+        "confirmed": "Réservation confirmée",
+        "confirmFailed": "Impossible de confirmer la réservation",
+        "decline": "Refuser",
+        "declined": "Réservation refusée",
+        "declineFailed": "Impossible de refuser la réservation",
+        "declineTitle": "Refuser cette réservation ?",
+        "declineBody": "Le client sera informé que vous ne pouvez pas l'accueillir. Cette action est irréversible.",
+        "confirmDecline": "Oui, refuser",
+        "emptyTitle": "Aucune réservation",
+        "emptyBody": "Quand quelqu'un réserve une de vos activités, elle apparaît ici.",
+        "filters": {
+            "all": "Toutes"
+        }
+    },
+    "notFound": {
+        "title": "Cette page est introuvable",
+        "body": "Le lien que vous avez suivi ne mène nulle part dans Guiddini.",
+        "cta": "Retour à l'accueil"
+    }
+}

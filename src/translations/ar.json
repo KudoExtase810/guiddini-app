@@ -1,0 +1,303 @@
+{
+    "common": {
+        "back": "رجوع",
+        "close": "إغلاق",
+        "cancel": "إلغاء",
+        "retry": "إعادة المحاولة",
+        "done": "تم",
+        "seeAll": "عرض الكل",
+        "signIn": "تسجيل الدخول",
+        "share": "مشاركة"
+    },
+    "tabs": {
+        "home": "الرئيسية",
+        "explore": "استكشف",
+        "bookings": "الحجوزات",
+        "profile": "الملف الشخصي"
+    },
+    "home": {
+        "hero": {
+            "title": "اكتشف روح البلاد",
+            "subtitle": "كنوز مخفية، تجارب محلية، لحظات لا تُنسى"
+        },
+        "searchPlaceholder": "ابحث عن أماكن وأنشطة",
+        "categories": "تصفح حسب الفئة",
+        "activities": {
+            "title": "الأنشطة المتاحة",
+            "subtitle": "أنشطة مختارة بعناية بالقرب منك"
+        },
+        "experiences": {
+            "title": "تجارب محلية لا تُنسى",
+            "subtitle": "رحلات منسّقة تبقى في الذاكرة"
+        }
+    },
+    "search": {
+        "title": "البحث",
+        "placeholder": "أنشطة، أماكن، مضيفون…",
+        "recent": "عمليات البحث الأخيرة",
+        "clearAll": "مسح الكل",
+        "suggestions": "اقتراحات",
+        "empty": "ابدأ الكتابة للعثور على أنشطة وأماكن ومضيفين",
+        "noResults": "لا توجد نتائج لهذا البحث"
+    },
+    "explore": {
+        "title": "استكشف",
+        "searchPlaceholder": "ابحث عن نشاط",
+        "filters": "التصفية",
+        "filtersTitle": "التصفية والترتيب",
+        "category": "الفئة",
+        "categoryAll": "الكل",
+        "priceRange": "نطاق السعر",
+        "minRating": "الحد الأدنى للتقييم",
+        "anyRating": "أي تقييم",
+        "sortBy": "الترتيب حسب",
+        "sort": {
+            "recent": "الأحدث",
+            "priceAsc": "السعر: من الأقل إلى الأعلى",
+            "priceDesc": "السعر: من الأعلى إلى الأقل",
+            "ratingDesc": "الأعلى تقييماً"
+        },
+        "apply": "عرض النتائج",
+        "reset": "إعادة تعيين",
+        "clearAll": "مسح الكل",
+        "results_zero": "لا نتائج",
+        "results_one": "نتيجة واحدة",
+        "results_two": "نتيجتان",
+        "results_few": "{{count}} نتائج",
+        "results_many": "{{count}} نتيجة",
+        "results_other": "{{count}} نتيجة",
+        "noResults": "لا توجد أنشطة تطابق التصفية",
+        "from": "ابتداءً من",
+        "loadMore": "عرض المزيد"
+    },
+    "activity": {
+        "hostedBy": "يستضيفه {{name}}",
+        "localProvider": "مضيف محلي",
+        "about": "عن هذا النشاط",
+        "reviews": "التقييمات",
+        "reviewsCount_zero": "لا تقييمات",
+        "reviewsCount_one": "تقييم واحد",
+        "reviewsCount_two": "تقييمان",
+        "reviewsCount_few": "{{count}} تقييمات",
+        "reviewsCount_many": "{{count}} تقييماً",
+        "reviewsCount_other": "{{count}} تقييم",
+        "noReviews": "لا توجد تقييمات بعد",
+        "bookNow": "احجز الآن",
+        "editActivity": "إدارة النشاط",
+        "from": "ابتداءً من",
+        "perPerson": "للشخص الواحد",
+        "notFound": "النشاط غير موجود"
+    },
+    "provider": {
+        "role": "مضيف محلي",
+        "activitiesTitle": "أنشطة {{name}}",
+        "noActivities": "لم ينشر هذا المضيف أي أنشطة بعد",
+        "stats": {
+            "activities": "الأنشطة",
+            "rating": "التقييم",
+            "joined": "انضم في"
+        }
+    },
+    "booking": {
+        "title": "احجز هذا النشاط",
+        "from": "ابتداءً من",
+        "confirm": "تأكيد الحجز",
+        "done": "تم",
+        "priceBreakdown": "تفاصيل السعر",
+        "confirmedTitle": "تم الحجز!",
+        "confirmedBody": "تم إشعار المضيف. ستتلقى تذكيراً قبل يوم من النشاط.",
+        "fields": {
+            "date": "التاريخ",
+            "guests": "الضيوف",
+            "guestsLabel_zero": "لا ضيوف",
+            "guestsLabel_one": "ضيف واحد",
+            "guestsLabel_two": "ضيفان",
+            "guestsLabel_few": "{{count}} ضيوف",
+            "guestsLabel_many": "{{count}} ضيفاً",
+            "guestsLabel_other": "{{count}} ضيف",
+            "notes": "هل من شيء يجب أن نعرفه؟",
+            "notesPlaceholder": "حساسية، اللغة المفضلة، احتياجات خاصة…"
+        },
+        "summary": {
+            "activity": "النشاط",
+            "date": "التاريخ",
+            "guests": "الضيوف",
+            "bookingId": "رقم الحجز",
+            "total": "المجموع"
+        },
+        "errors": {
+            "dateRequired": "اختر تاريخاً",
+            "failed": "تعذر إنشاء الحجز"
+        },
+        "signInTitle": "سجّل الدخول للحجز",
+        "signInBody": "أنشئ حساباً أو سجّل الدخول لتأمين مكانك."
+    },
+    "bookings": {
+        "title": "حجوزاتي",
+        "emptyTitle": "لا حجوزات بعد",
+        "emptyBody": "عند حجز نشاط سيظهر هنا.",
+        "exploreCta": "استكشف الأنشطة",
+        "signInTitle": "رحلاتك تعيش هنا",
+        "signInBody": "سجّل الدخول لعرض حجوزاتك وإدارتها.",
+        "status": {
+            "PENDING": "قيد الانتظار",
+            "CONFIRMED": "مؤكد",
+            "CANCELLED": "ملغى",
+            "COMPLETED": "مكتمل"
+        },
+        "guests_zero": "لا ضيوف",
+        "guests_one": "ضيف واحد",
+        "guests_two": "ضيفان",
+        "guests_few": "{{count}} ضيوف",
+        "guests_many": "{{count}} ضيفاً",
+        "guests_other": "{{count}} ضيف",
+        "cancel": "إلغاء الحجز",
+        "cancelTitle": "إلغاء هذا الحجز؟",
+        "cancelBody": "سيتم إشعار المضيف. لا يمكن التراجع عن هذا.",
+        "keep": "الاحتفاظ به",
+        "confirmCancel": "نعم، إلغاء",
+        "cancelled": "تم إلغاء الحجز",
+        "cancelFailed": "تعذر إلغاء الحجز"
+    },
+    "profile": {
+        "title": "الملف الشخصي",
+        "guestTitle": "مرحباً بك في Guiddini",
+        "guestBody": "سجّل الدخول لحجز الأنشطة وإدارة رحلاتك والمزيد.",
+        "account": {
+            "title": "الحساب",
+            "name": "الاسم",
+            "namePlaceholder": "اسمك",
+            "email": "البريد الإلكتروني",
+            "save": "حفظ التغييرات",
+            "updated": "تم تحديث الملف الشخصي",
+            "updateFailed": "تعذر تحديث الملف الشخصي"
+        },
+        "language": {
+            "title": "اللغة"
+        },
+        "provider": {
+            "title": "أدوات المضيف",
+            "newActivity": "نشر نشاط جديد",
+            "myActivities": "أنشطتي",
+            "incomingBookings": "الحجوزات الواردة"
+        },
+        "signOut": "تسجيل الخروج",
+        "version": "Guiddini v{{version}}"
+    },
+    "auth": {
+        "welcomeTitle": "مرحباً بك في Guiddini",
+        "welcomeSubtitle": "أدخل بريدك الإلكتروني لتسجيل الدخول أو إنشاء حساب",
+        "emailLabel": "البريد الإلكتروني",
+        "emailPlaceholder": "you@example.com",
+        "continueWithEmail": "المتابعة بالبريد الإلكتروني",
+        "checkEmailTitle": "تحقق من بريدك",
+        "checkEmailBody": "أرسلنا رمزاً من 6 أرقام إلى",
+        "verify": "تسجيل الدخول",
+        "resendCode": "إعادة إرسال الرمز",
+        "resendIn": "إعادة الإرسال خلال {{count}} ث",
+        "codeSent": "تم إرسال رمز التحقق إلى بريدك",
+        "useDifferentEmail": "استخدام بريد آخر",
+        "errors": {
+            "invalidEmail": "أدخل بريداً إلكترونياً صالحاً",
+            "sendFailed": "تعذر إرسال الرمز",
+            "verifyFailed": "رمز غير صالح أو منتهي الصلاحية"
+        },
+        "codeResent": "تمت إعادة إرسال رمز التحقق"
+    },
+    "onboarding": {
+        "language": {
+            "title": "اختر لغتك",
+            "subtitle": "سنضبط بقية التطبيق لتناسبها"
+        },
+        "slides": {
+            "discover": {
+                "title": "اكتشف روح البلاد",
+                "description": "مسارات مخفية، مدن عتيقة نابضة، كثبان تمتد بلا نهاية — كلها منسّقة، كلها حقيقية."
+            },
+            "locals": {
+                "title": "بضيافة من يعيشون المكان",
+                "description": "كل نشاط يأتي من شخص محلي يعرف المكان عن ظهر قلب."
+            },
+            "book": {
+                "title": "احجز في ثوانٍ، وعُد بقصص",
+                "description": "اختر تاريخاً، أمّن مكانك، واحضر فقط. نحن نتكفل بالباقي."
+            }
+        },
+        "continue": "متابعة",
+        "next": "التالي",
+        "start": "ابدأ الاستكشاف"
+    },
+    "newActivity": {
+        "title": "نشاط جديد",
+        "publish": "نشر النشاط",
+        "successToast": "تم نشر النشاط",
+        "sections": {
+            "media": "الصور",
+            "basics": "الأساسيات",
+            "details": "التفاصيل"
+        },
+        "media": {
+            "add": "إضافة",
+            "hint": "{{count}}/{{max}} — الأولى ستكون صورة الغلاف",
+            "uploading": "جارٍ الرفع…"
+        },
+        "fields": {
+            "title": "العنوان",
+            "titlePlaceholder": "مثال: جولة على الجمال عند الغروب في تاغيت",
+            "description": "الوصف",
+            "descriptionPlaceholder": "أخبر الناس ما الذي يجعل هذا النشاط مميزاً — ماذا سيرون ويفعلون ويعيشون.",
+            "category": "الفئة",
+            "categoryPlaceholder": "اختر فئة",
+            "wilaya": "الولاية",
+            "wilayaPlaceholder": "أين يحدث هذا؟",
+            "price": "السعر للشخص (دج)"
+        },
+        "errors": {
+            "titleTooShort": "أعطه عنواناً من 4 أحرف على الأقل",
+            "descriptionTooShort": "المزيد من التفاصيل يساعد — 20 حرفاً على الأقل",
+            "categoryRequired": "اختر فئة",
+            "wilayaRequired": "اختر ولاية",
+            "priceRequired": "حدد سعراً أكبر من 0",
+            "mediaRequired": "أضف صورة واحدة على الأقل",
+            "uploadFailed": "تعذر رفع الصور",
+            "failed": "تعذر نشر النشاط"
+        }
+    },
+    "editActivity": {
+        "title": "تعديل النشاط",
+        "save": "حفظ التغييرات",
+        "updated": "تم تحديث النشاط",
+        "updateFailed": "تعذر حفظ التغييرات",
+        "delete": "حذف هذا النشاط",
+        "deleteTitle": "حذف هذا النشاط؟",
+        "deleteBody": "سيختفي من Guiddini مع حجوزاته. لا يمكن التراجع عن هذا.",
+        "confirmDelete": "نعم، احذف",
+        "deleted": "تم حذف النشاط",
+        "deleteFailed": "تعذر حذف النشاط",
+        "notAllowed": "يمكنك تعديل الأنشطة التي تستضيفها فقط"
+    },
+    "incomingBookings": {
+        "title": "الحجوزات الواردة",
+        "bookedBy": "حجزه {{name}}",
+        "notes": "ملاحظات الضيف",
+        "confirm": "تأكيد",
+        "confirmed": "تم تأكيد الحجز",
+        "confirmFailed": "تعذر تأكيد الحجز",
+        "decline": "رفض",
+        "declined": "تم رفض الحجز",
+        "declineFailed": "تعذر رفض الحجز",
+        "declineTitle": "رفض هذا الحجز؟",
+        "declineBody": "سيتم إعلام الضيف بأنك لا تستطيع استضافته. لا يمكن التراجع عن هذا.",
+        "confirmDecline": "نعم، ارفض",
+        "emptyTitle": "لا توجد حجوزات بعد",
+        "emptyBody": "عندما يحجز أحدهم أحد أنشطتك، سيظهر هنا.",
+        "filters": {
+            "all": "الكل"
+        }
+    },
+    "notFound": {
+        "title": "هذه الصفحة غير موجودة",
+        "body": "الرابط الذي اتبعته لا يؤدي إلى أي مكان في Guiddini.",
+        "cta": "العودة إلى الرئيسية"
+    }
+}

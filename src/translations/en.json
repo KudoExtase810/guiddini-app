@@ -1,0 +1,287 @@
+{
+    "common": {
+        "back": "Back",
+        "close": "Close",
+        "cancel": "Cancel",
+        "retry": "Retry",
+        "done": "Done",
+        "seeAll": "See all",
+        "signIn": "Sign in",
+        "share": "Share"
+    },
+    "tabs": {
+        "home": "Home",
+        "explore": "Explore",
+        "bookings": "Bookings",
+        "profile": "Profile"
+    },
+    "home": {
+        "hero": {
+            "title": "Discover the soul of the country",
+            "subtitle": "Hidden gems, local experiences, unforgettable moments"
+        },
+        "searchPlaceholder": "Find places and things to do",
+        "categories": "Browse by category",
+        "activities": {
+            "title": "Available activities",
+            "subtitle": "Hand-picked things to do near you"
+        },
+        "experiences": {
+            "title": "Unforgettable local experiences",
+            "subtitle": "Curated journeys that stay with you"
+        }
+    },
+    "search": {
+        "title": "Search",
+        "placeholder": "Activities, places, hosts…",
+        "recent": "Recent searches",
+        "clearAll": "Clear all",
+        "suggestions": "Suggestions",
+        "empty": "Start typing to find activities, places, and hosts",
+        "noResults": "Nothing matches that search"
+    },
+    "explore": {
+        "title": "Explore",
+        "searchPlaceholder": "Search activities",
+        "filters": "Filters",
+        "filtersTitle": "Filters & sorting",
+        "category": "Category",
+        "categoryAll": "All",
+        "priceRange": "Price range",
+        "minRating": "Minimum rating",
+        "anyRating": "Any",
+        "sortBy": "Sort by",
+        "sort": {
+            "recent": "Most recent",
+            "priceAsc": "Price: low to high",
+            "priceDesc": "Price: high to low",
+            "ratingDesc": "Top rated"
+        },
+        "apply": "Show results",
+        "reset": "Reset",
+        "clearAll": "Clear all",
+        "results_one": "{{count}} result",
+        "results_other": "{{count}} results",
+        "noResults": "No activities match your filters",
+        "from": "From",
+        "loadMore": "Load more"
+    },
+    "activity": {
+        "hostedBy": "Hosted by {{name}}",
+        "localProvider": "Local provider",
+        "about": "About this activity",
+        "reviews": "Reviews",
+        "reviewsCount_one": "{{count}} review",
+        "reviewsCount_other": "{{count}} reviews",
+        "noReviews": "No reviews yet",
+        "bookNow": "Book now",
+        "editActivity": "Manage activity",
+        "from": "From",
+        "perPerson": "per person",
+        "notFound": "Activity not found"
+    },
+    "provider": {
+        "role": "Local provider",
+        "activitiesTitle": "Activities by {{name}}",
+        "noActivities": "This provider hasn't published any activities yet",
+        "stats": {
+            "activities": "Activities",
+            "rating": "Rating",
+            "joined": "Joined"
+        }
+    },
+    "booking": {
+        "title": "Book this activity",
+        "from": "From",
+        "confirm": "Confirm booking",
+        "done": "Done",
+        "priceBreakdown": "Price breakdown",
+        "confirmedTitle": "You're booked!",
+        "confirmedBody": "Your host has been notified. You'll get a reminder a day before the activity.",
+        "fields": {
+            "date": "Date",
+            "guests": "Guests",
+            "guestsLabel_one": "{{count}} guest",
+            "guestsLabel_other": "{{count}} guests",
+            "notes": "Anything we should know?",
+            "notesPlaceholder": "Allergies, language preference, accessibility needs…"
+        },
+        "summary": {
+            "activity": "Activity",
+            "date": "Date",
+            "guests": "Guests",
+            "bookingId": "Booking ID",
+            "total": "Total"
+        },
+        "errors": {
+            "dateRequired": "Pick a date",
+            "failed": "Couldn't create the booking"
+        },
+        "signInTitle": "Sign in to book",
+        "signInBody": "Create an account or sign in to reserve your spot."
+    },
+    "bookings": {
+        "title": "My bookings",
+        "emptyTitle": "No bookings yet",
+        "emptyBody": "When you book an activity it will show up here.",
+        "exploreCta": "Explore activities",
+        "signInTitle": "Your trips live here",
+        "signInBody": "Sign in to see and manage your bookings.",
+        "status": {
+            "PENDING": "Pending",
+            "CONFIRMED": "Confirmed",
+            "CANCELLED": "Cancelled",
+            "COMPLETED": "Completed"
+        },
+        "guests_one": "{{count}} guest",
+        "guests_other": "{{count}} guests",
+        "cancel": "Cancel booking",
+        "cancelTitle": "Cancel this booking?",
+        "cancelBody": "The host will be notified. This can't be undone.",
+        "keep": "Keep it",
+        "confirmCancel": "Yes, cancel",
+        "cancelled": "Booking cancelled",
+        "cancelFailed": "Couldn't cancel the booking"
+    },
+    "profile": {
+        "title": "Profile",
+        "guestTitle": "Welcome to Guiddini",
+        "guestBody": "Sign in to book activities, manage your trips, and more.",
+        "account": {
+            "title": "Account",
+            "name": "Name",
+            "namePlaceholder": "Your name",
+            "email": "Email",
+            "save": "Save changes",
+            "updated": "Profile updated",
+            "updateFailed": "Couldn't update profile"
+        },
+        "language": {
+            "title": "Language"
+        },
+        "provider": {
+            "title": "Provider tools",
+            "newActivity": "Publish a new activity",
+            "myActivities": "My activities",
+            "incomingBookings": "Incoming bookings"
+        },
+        "signOut": "Sign out",
+        "version": "Guiddini v{{version}}"
+    },
+    "auth": {
+        "welcomeTitle": "Welcome to Guiddini",
+        "welcomeSubtitle": "Enter your email to sign in or create an account",
+        "emailLabel": "Email",
+        "emailPlaceholder": "you@example.com",
+        "continueWithEmail": "Continue with email",
+        "checkEmailTitle": "Check your email",
+        "checkEmailBody": "We sent a 6-digit code to",
+        "verify": "Sign in",
+        "resendCode": "Resend code",
+        "resendIn": "Resend in {{count}}s",
+        "codeSent": "Verification code sent to your email",
+        "useDifferentEmail": "Use a different email",
+        "errors": {
+            "invalidEmail": "Enter a valid email",
+            "sendFailed": "Couldn't send the code",
+            "verifyFailed": "Invalid or expired code"
+        },
+        "codeResent": "Verification code resent"
+    },
+    "onboarding": {
+        "language": {
+            "title": "Choose your language",
+            "subtitle": "We'll set the rest of the app to match"
+        },
+        "slides": {
+            "discover": {
+                "title": "Discover the soul of the country",
+                "description": "Hidden trails, vibrant medinas, dunes that stretch forever — all curated, all real."
+            },
+            "locals": {
+                "title": "Hosted by people who live it",
+                "description": "Every activity comes from a local who knows the place inside out."
+            },
+            "book": {
+                "title": "Book in seconds, leave with stories",
+                "description": "Pick a date, secure your spot, and just show up. We handle the rest."
+            }
+        },
+        "continue": "Continue",
+        "next": "Next",
+        "start": "Start exploring"
+    },
+    "newActivity": {
+        "title": "New activity",
+        "publish": "Publish activity",
+        "successToast": "Activity published",
+        "sections": {
+            "media": "Photos",
+            "basics": "Basics",
+            "details": "Details"
+        },
+        "media": {
+            "add": "Add",
+            "hint": "{{count}}/{{max}} — first one is the cover",
+            "uploading": "Uploading…"
+        },
+        "fields": {
+            "title": "Title",
+            "titlePlaceholder": "e.g. Sunset camel ride in Taghit",
+            "description": "Description",
+            "descriptionPlaceholder": "Tell people what makes this activity special — what they'll see, do, and experience.",
+            "category": "Category",
+            "categoryPlaceholder": "Pick a category",
+            "wilaya": "Wilaya",
+            "wilayaPlaceholder": "Where does this happen?",
+            "price": "Price per person (DA)"
+        },
+        "errors": {
+            "titleTooShort": "Give it a title with at least 4 characters",
+            "descriptionTooShort": "A bit more detail helps — at least 20 characters",
+            "categoryRequired": "Pick a category",
+            "wilayaRequired": "Pick a wilaya",
+            "priceRequired": "Set a price above 0",
+            "mediaRequired": "Add at least one photo",
+            "uploadFailed": "Couldn't upload your photos",
+            "failed": "Couldn't publish the activity"
+        }
+    },
+    "editActivity": {
+        "title": "Edit activity",
+        "save": "Save changes",
+        "updated": "Activity updated",
+        "updateFailed": "Couldn't save your changes",
+        "delete": "Delete this activity",
+        "deleteTitle": "Delete this activity?",
+        "deleteBody": "It will disappear from Guiddini along with its bookings. This can't be undone.",
+        "confirmDelete": "Yes, delete",
+        "deleted": "Activity deleted",
+        "deleteFailed": "Couldn't delete the activity",
+        "notAllowed": "You can only edit activities you host"
+    },
+    "incomingBookings": {
+        "title": "Incoming bookings",
+        "bookedBy": "Booked by {{name}}",
+        "notes": "Guest notes",
+        "confirm": "Confirm",
+        "confirmed": "Booking confirmed",
+        "confirmFailed": "Couldn't confirm the booking",
+        "decline": "Decline",
+        "declined": "Booking declined",
+        "declineFailed": "Couldn't decline the booking",
+        "declineTitle": "Decline this booking?",
+        "declineBody": "The guest will be notified that you can't host them. This can't be undone.",
+        "confirmDecline": "Yes, decline",
+        "emptyTitle": "No bookings yet",
+        "emptyBody": "When someone books one of your activities, it shows up here.",
+        "filters": {
+            "all": "All"
+        }
+    },
+    "notFound": {
+        "title": "This page went off the map",
+        "body": "The link you followed doesn't lead anywhere in Guiddini.",
+        "cta": "Back to home"
+    }
+}

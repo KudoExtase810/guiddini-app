@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Guiddini</string>
+    <string name="title_activity_main">Guiddini</string>
+    <string name="package_name">com.guiddini.app</string>
+    <string name="custom_url_scheme">com.guiddini.app</string>
+</resources>
